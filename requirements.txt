@@ -1,0 +1,16 @@
+# Core AI and Orchestration
+langchain
+langchain-community
+langchain-core
+ollama
+langchain-ollama 
+# Speech-to-Text
+openai-whisper
+sounddevice
+scipy
+
+# Utilities
+python-dotenv
+
+# Optional, but recommended for robustness
+ffmpeg-python
